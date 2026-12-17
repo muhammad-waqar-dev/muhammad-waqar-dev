@@ -14,7 +14,7 @@
   <a href="https://www.linkedin.com/in/muhammad-waqar-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/muhammad-waqar-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://muhammad-waqar-dev-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://drive.google.com/file/d/1P1oiTZJQBCeD6vAJeUaVT2Vy9Q2jf8Fw/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/10hSvEmOqWGEx6DkhQBb4hs_fUR1qMkuc/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
   <a href="https://www.hackerrank.com/profile/muhammad_waqar_1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
   <a href="https://chromewebstore.google.com/detail/global-visa-checker/kbokbkjlghfjompjkagkpdmkbmnaaogh"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
   <a href="mailto:muhammad.waqar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -25,7 +25,7 @@
 ## 👨‍💻 About Me
 <img align="right" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="340" alt="Coding" />
 
-- 🤖 **Senior AI Software Engineer** @ Norstella UK (pharma data intelligence: the *Fusion* drug-development-lifecycle platform) · Ex-**Senior SWE** @ Pakistan Single Window · Ex-**Full Stack Developer** @ Ivolve.io. [**Why I fit your team**](https://drive.google.com/file/d/1P1oiTZJQBCeD6vAJeUaVT2Vy9Q2jf8Fw/view?usp=sharing)
+- 🤖 **Senior AI Software Engineer** @ Norstella UK (pharma data intelligence: the *Fusion* drug-development-lifecycle platform) · Ex-**Senior SWE** @ Pakistan Single Window · Ex-**Full Stack Developer** @ Ivolve.io. [**Why I fit your team**](https://drive.google.com/file/d/10hSvEmOqWGEx6DkhQBb4hs_fUR1qMkuc/view?usp=sharing)
 - 🚀 Shipping **Generative AI · RAG · Agentic AI · MCP** into enterprise products with **OpenAI, Google Gemini and Claude**, plus fully local RAG with **Ollama + Qdrant**.
 - 🧠 **MS in Data Science** @ NED University (Machine Learning · Deep Learning · NLP · Generative AI · Computer Vision) · **BS Computer Science** @ University of Karachi.
 - 🏗️ Architected **30+ micro-frontend modules and microservices** alongside **100+ engineers**, unifying **5 acquired products** into one platform.
