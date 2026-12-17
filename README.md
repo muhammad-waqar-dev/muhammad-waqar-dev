@@ -361,7 +361,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammad-waqar-dev&layout=compact&langs_count=8&theme=transparent&hide_border=true" height="170" alt="Top languages" />
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com/?user=muhammad-waqar-dev&theme=transparent&hide_border=true" alt="GitHub streak" /></p>
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=muhammad-waqar-dev&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" /></p>
 
 ---
 
