@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 330" width="1280" height="330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset=".55" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" x2="1">
+      <stop offset="0" stop-color="#2ea8ff"/>
+      <stop offset="1" stop-color="#7ee787"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="330" rx="18" fill="#f6f8fa"/>
+
+  <!-- Profile card -->
+  <rect x="16" y="16" width="470" height="298" rx="14" fill="url(#hero)"/>
+  <circle cx="86" cy="86" r="44" fill="none" stroke="url(#ring)" stroke-width="4"/>
+  <circle cx="86" cy="86" r="38" fill="#ffffff" fill-opacity=".1"/>
+  <text x="86" y="98" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">MW</text>
+  <text x="148" y="78" font-size="27" font-weight="700" fill="#ffffff">Muhammad Waqar</text>
+  <text x="148" y="104" font-size="15" fill="#9fd3ff">github.com/muhammad-waqar-dev</text>
+  <text x="40" y="168" font-size="19" font-weight="600" fill="#ffffff">Senior AI Software Engineer</text>
+  <text x="40" y="195" font-size="15" fill="#d0e4ee">LLM · RAG · Agentic AI · MCP · Full-Stack</text>
+  <text x="40" y="219" font-size="15" fill="#d0e4ee">Python · Java · TypeScript · React · Spring Boot</text>
+  <g font-size="13" font-weight="600">
+    <rect x="40" y="244" width="150" height="34" rx="17" fill="#2ea8ff" fill-opacity=".18" stroke="#2ea8ff"/>
+    <text x="115" y="266" fill="#9fd3ff" text-anchor="middle">Norstella UK · Remote</text>
+    <rect x="200" y="244" width="130" height="34" rx="17" fill="#7ee787" fill-opacity=".15" stroke="#7ee787"/>
+    <text x="265" y="266" fill="#b6f2bc" text-anchor="middle">MS Data Science</text>
+    <rect x="340" y="244" width="122" height="34" rx="17" fill="#ffa657" fill-opacity=".15" stroke="#ffa657"/>
+    <text x="401" y="266" fill="#ffd2a6" text-anchor="middle">Europe / GCC</text>
+  </g>
+
+  <!-- Stat tiles -->
+  <g>
+    <rect x="502" y="16" width="176" height="141" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="590" y="78" font-size="40" font-weight="800" fill="#0969da" text-anchor="middle">7+</text>
+    <text x="590" y="106" font-size="14" fill="#57606a" text-anchor="middle">Years building</text>
+    <text x="590" y="125" font-size="14" fill="#57606a" text-anchor="middle">production SaaS</text>
+
+    <rect x="694" y="16" width="176" height="141" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="782" y="78" font-size="40" font-weight="800" fill="#1a7f37" text-anchor="middle">30+</text>
+    <text x="782" y="106" font-size="14" fill="#57606a" text-anchor="middle">Micro-frontends &amp;</text>
+    <text x="782" y="125" font-size="14" fill="#57606a" text-anchor="middle">microservices</text>
+
+    <rect x="502" y="173" width="176" height="141" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="590" y="235" font-size="40" font-weight="800" fill="#bf5700" text-anchor="middle">4×</text>
+    <text x="590" y="263" font-size="14" fill="#57606a" text-anchor="middle">Awards for outstanding</text>
+    <text x="590" y="282" font-size="14" fill="#57606a" text-anchor="middle">contribution</text>
+
+    <rect x="694" y="173" width="176" height="141" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="782" y="235" font-size="40" font-weight="800" fill="#8250df" text-anchor="middle">80+</text>
+    <text x="782" y="263" font-size="14" fill="#57606a" text-anchor="middle">Public repositories</text>
+    <text x="782" y="282" font-size="14" fill="#57606a" text-anchor="middle">on GitHub</text>
+  </g>
+
+  <!-- Career timeline -->
+  <rect x="886" y="16" width="378" height="298" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="910" y="52" font-size="17" font-weight="700" fill="#24292f">Career path</text>
+  <line x1="926" y1="82" x2="926" y2="290" stroke="#d0d7de" stroke-width="3"/>
+  <g font-size="14">
+    <circle cx="926" cy="88" r="8" fill="#0969da"/>
+    <text x="946" y="86" font-weight="700" fill="#24292f">Norstella UK · Senior SWE</text>
+    <text x="946" y="105" fill="#57606a">Dec 2023 – Present · Pharma AI</text>
+
+    <circle cx="926" cy="140" r="8" fill="#1a7f37"/>
+    <text x="946" y="138" font-weight="700" fill="#24292f">MS Data Science · NED University</text>
+    <text x="946" y="157" fill="#57606a">2024 – 2025 · ML · NLP · GenAI</text>
+
+    <circle cx="926" cy="192" r="8" fill="#bf5700"/>
+    <text x="946" y="190" font-weight="700" fill="#24292f">Pakistan Single Window · Senior SWE</text>
+    <text x="946" y="209" fill="#57606a">Mar 2022 – Dec 2023 · GovTech</text>
+
+    <circle cx="926" cy="244" r="8" fill="#8250df"/>
+    <text x="946" y="242" font-weight="700" fill="#24292f">Ivolve.io · Full Stack Developer</text>
+    <text x="946" y="261" fill="#57606a">Nov 2019 – Mar 2022 · Hybrid Cloud</text>
+  </g>
+</svg>
